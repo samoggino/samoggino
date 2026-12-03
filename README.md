@@ -26,7 +26,7 @@ install them from inside the shell.
 <tr>
 <td width="50%" valign="top">
 
-### [dankObsidian](https://github.com/Samoggino/dankObsidian) ![stars](https://img.shields.io/github/stars/Samoggino/dankObsidian?style=flat)
+### [dankObsidian](https://github.com/Samoggino/dankObsidian) ![stars](https://img.shields.io/github/stars/Samoggino/dankObsidian?style=flat&logo=obsidian&logoColor=white&labelColor=7C3AED)
 
 Open your **Obsidian** vaults from the launcher.
 
@@ -38,7 +38,7 @@ Open your **Obsidian** vaults from the launcher.
 </td>
 <td width="50%" valign="top">
 
-### [dankGithub](https://github.com/Samoggino/dankGithub) ![stars](https://img.shields.io/github/stars/Samoggino/dankGithub?style=flat)
+### [dankGithub](https://github.com/Samoggino/dankGithub) ![stars](https://img.shields.io/github/stars/Samoggino/dankGithub?style=flat&logo=github&logoColor=white&labelColor=181717)
 
 All your **GitHub** repositories in the launcher, **optionally including private ones**.
 
