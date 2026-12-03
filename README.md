@@ -87,7 +87,7 @@ Decision Making with Constraint Programming.
 
 **BSc in Information Science for Management, University of Bologna** · *2020 – 2025*
 Thesis: *Oltre i blocchi*, a topological analysis of Bitcoin's **Lightning Network**
-([PDF](https://github.com/samoggino/tesi/blob/main/simone_samoggia_tesi.pdf) · [code](https://github.com/Samoggino/tesi)).
+([PDF](https://github.com/samoggino/tesi/blob/main/simone_samoggia_tesi.pdf) · [slides](https://github.com/samoggino/tesi/blob/main/simone_samoggia_presentazione_tesi.pdf) · [code](https://github.com/Samoggino/tesi)).
 
 ## 💼 Experience
 
@@ -109,7 +109,7 @@ Thesis: *Oltre i blocchi*, a topological analysis of Bitcoin's **Lightning Netwo
 | Project | What it is | Stack |
 |---|---|---|
 | [**Eurovision SNA**](https://github.com/Samoggino/social-network-analysis) 👥 | Jury and televote voting networks for 2016–2026 (20 directed weighted graphs). Reciprocity, triads, temporal persistence, communities and homophily, compared against MCMC null models with Holm correction, plus a predictive model of the televote. | Python, Gephi, LaTeX |
-| [**Lightning Network topology**](https://github.com/Samoggino/tesi) | BSc thesis: whether the Lightning Network graph is scale-free or small-world, and how centralised it is (degree distribution, clustering, centrality, comparison with random graphs). [📄 Read the thesis](https://github.com/samoggino/tesi/blob/main/simone_samoggia_tesi.pdf) (Italian). | Python, Cytoscape, Gephi |
+| [**Lightning Network topology**](https://github.com/Samoggino/tesi) | BSc thesis: whether the Lightning Network graph is scale-free or small-world, and how centralised it is (degree distribution, clustering, centrality, comparison with random graphs). [📄 Thesis](https://github.com/samoggino/tesi/blob/main/simone_samoggia_tesi.pdf) · [📊 Slides](https://github.com/samoggino/tesi/blob/main/simone_samoggia_presentazione_tesi.pdf) (in Italian). | Python, Cytoscape, Gephi |
 | [**Obesity prediction**](https://github.com/Samoggino/obesity-prediction) | Statistics project: data cleaning, exploratory analysis, regression, and classification with logistic regression and SVM tuned by grid search. | Python, scikit-learn, statsmodels |
 
 ### Apps, web & graphics
