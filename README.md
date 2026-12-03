@@ -26,7 +26,7 @@ install them from inside the shell.
 <tr>
 <td width="50%" valign="top">
 
-### [dankObsidian](https://github.com/Samoggino/dankObsidian) ![stars](https://img.shields.io/github/stars/Samoggino/dankObsidian?style=flat&logo=obsidian&logoColor=white&labelColor=7C3AED)
+### [dankObsidian](https://github.com/Samoggino/dankObsidian) <img align="absmiddle" src="https://img.shields.io/github/stars/Samoggino/dankObsidian?style=flat&logo=obsidian&logoColor=white&labelColor=7C3AED" alt="stars">
 
 Open your **Obsidian** vaults from the launcher.
 
@@ -38,7 +38,7 @@ Open your **Obsidian** vaults from the launcher.
 </td>
 <td width="50%" valign="top">
 
-### [dankGithub](https://github.com/Samoggino/dankGithub) ![stars](https://img.shields.io/github/stars/Samoggino/dankGithub?style=flat&logo=github&logoColor=white&labelColor=181717)
+### [dankGithub](https://github.com/Samoggino/dankGithub) <img align="absmiddle" src="https://img.shields.io/github/stars/Samoggino/dankGithub?style=flat&logo=github&logoColor=white&labelColor=181717" alt="stars">
 
 All your **GitHub** repositories in the launcher, **optionally including private ones**.
 
@@ -149,39 +149,39 @@ Thesis: *Oltre i blocchi*, a topological analysis of Bitcoin's **Lightning Netwo
 ## 🛠️ Tech stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
-![QML](https://img.shields.io/badge/QML-41CD52?logo=qt&logoColor=white)
-![Bash](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
+<img align="absmiddle" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+<img align="absmiddle" src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
+<img align="absmiddle" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
+<img align="absmiddle" src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" alt="C">
+<img align="absmiddle" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
+<img align="absmiddle" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+<img align="absmiddle" src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white" alt="PHP">
+<img align="absmiddle" src="https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white" alt="SQL">
+<img align="absmiddle" src="https://img.shields.io/badge/QML-41CD52?logo=qt&logoColor=white" alt="QML">
+<img align="absmiddle" src="https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white" alt="Bash">
+<img align="absmiddle" src="https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white" alt="LaTeX">
 
 **Frameworks & libraries**
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244c5a?logo=grpc&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
-![OpenMP / MPI](https://img.shields.io/badge/OpenMP_%2F_MPI-555555)
-![WebGL](https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white)
+<img align="absmiddle" src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
+<img align="absmiddle" src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js">
+<img align="absmiddle" src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
+<img align="absmiddle" src="https://img.shields.io/badge/gRPC-244c5a?logo=grpc&logoColor=white" alt="gRPC">
+<img align="absmiddle" src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+<img align="absmiddle" src="https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face">
+<img align="absmiddle" src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img align="absmiddle" src="https://img.shields.io/badge/OpenMP_%2F_MPI-555555" alt="OpenMP / MPI">
+<img align="absmiddle" src="https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white" alt="WebGL">
 
 **Data & tools**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white)
-![LM Studio](https://img.shields.io/badge/LM_Studio-4338CA)
-![Gephi](https://img.shields.io/badge/Gephi-2C2C2C)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white)
+<img align="absmiddle" src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white" alt="MySQL">
+<img align="absmiddle" src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white" alt="MongoDB">
+<img align="absmiddle" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+<img align="absmiddle" src="https://img.shields.io/badge/Ollama-000000?logo=ollama&logoColor=white" alt="Ollama">
+<img align="absmiddle" src="https://img.shields.io/badge/LM_Studio-4338CA" alt="LM Studio">
+<img align="absmiddle" src="https://img.shields.io/badge/Gephi-2C2C2C" alt="Gephi">
+<img align="absmiddle" src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
+<img align="absmiddle" src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="Linux">
+<img align="absmiddle" src="https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white" alt="Tailscale">
 
 ## 🌍 Languages
 
@@ -191,5 +191,5 @@ Thesis: *Oltre i blocchi*, a topological analysis of Bitcoin's **Lightning Netwo
 
 [![Email](https://img.shields.io/badge/Email-btc195%40protonmail.com-6D4AFF?logo=protonmail&logoColor=white)](mailto:btc195@protonmail.com)
 <!-- TODO: add LinkedIn if you want it here
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/...)
+[<img align="absmiddle" src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn">](https://www.linkedin.com/in/...)
 -->
