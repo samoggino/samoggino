@@ -35,8 +35,6 @@ Open your **Obsidian** vaults from the launcher.
 - Hide vaults, open a vault's folder, custom trigger or always-active mode
 - Works with both native and **Flatpak** Obsidian
 
-Accepted in the registry with [PR #130](https://github.com/duxlabs-dev/dux-plugin-registry/pull/130)
-
 </td>
 <td width="50%" valign="top">
 
@@ -49,13 +47,23 @@ All your **GitHub** repositories in the launcher, **optionally including private
 - Context menu: issues, pull requests, copy URL or SSH clone URL
 - Token stored encrypted in the **system keyring**; cached list, so it answers instantly and works offline
 
-Accepted in the registry with [PR #1203](https://github.com/duxlabs-dev/dux-plugin-registry/pull/1203)
-
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Samoggino/dankObsidian/main/screenshot.png" alt="dankObsidian screenshot"></td>
-<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Samoggino/dankGithub/main/screenshot.png" alt="dankGithub screenshot"></td>
+<td width="50%" align="center" valign="top">
+
+Accepted in the registry with [PR #130](https://github.com/duxlabs-dev/dux-plugin-registry/pull/130)
+
+<img src="https://raw.githubusercontent.com/Samoggino/dankObsidian/main/screenshot.png" alt="dankObsidian screenshot">
+
+</td>
+<td width="50%" align="center" valign="top">
+
+Accepted in the registry with [PR #1203](https://github.com/duxlabs-dev/dux-plugin-registry/pull/1203)
+
+<img src="https://raw.githubusercontent.com/Samoggino/dankGithub/main/screenshot.png" alt="dankGithub screenshot">
+
+</td>
 </tr>
 </table>
 
