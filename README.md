@@ -37,8 +37,6 @@ Open your **Obsidian** vaults from the launcher.
 
 Accepted in the registry with [PR #130](https://github.com/duxlabs-dev/dux-plugin-registry/pull/130)
 
-<img src="https://raw.githubusercontent.com/Samoggino/dankObsidian/main/screenshot.png" alt="dankObsidian screenshot">
-
 </td>
 <td width="50%" valign="top">
 
@@ -53,9 +51,11 @@ All your **GitHub** repositories in the launcher, **optionally including private
 
 Accepted in the registry with [PR #1203](https://github.com/duxlabs-dev/dux-plugin-registry/pull/1203)
 
-<img src="https://raw.githubusercontent.com/Samoggino/dankGithub/main/screenshot.png" alt="dankGithub screenshot">
-
 </td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Samoggino/dankObsidian/main/screenshot.png" alt="dankObsidian screenshot"></td>
+<td width="50%" align="center" valign="top"><img src="https://raw.githubusercontent.com/Samoggino/dankGithub/main/screenshot.png" alt="dankGithub screenshot"></td>
 </tr>
 </table>
 
