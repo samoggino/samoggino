@@ -129,7 +129,7 @@ Thesis: *Oltre i blocchi*, a topological analysis of Bitcoin's **Lightning Netwo
 | [**QueryDB**](https://github.com/Samoggino/QueryDB) | Platform where teachers create SQL exercises and tests and students solve them and get graded, with rankings and messages. | PHP, MySQL, MongoDB |
 | [**CardMaster**](https://github.com/serranoandre/CardMaster_progettoSWENG) 👥 | Web app to manage and trade collectible cards: collections, wishlists, decks and trade offers. Built with issues and PRs, in a 4-person team. | Java, GWT, Maven, JUnit |
 | [**Squealer**](https://github.com/tommiquinta/Squealer) 👥 | A Twitter-like social network built for the Web Technologies course. | Next.js, React, Supabase, Tailwind |
-| [**McQueen**](https://github.com/Samoggino/mcqueen-CG) 🚧 | Interactive 3D scene in raw **WebGL**: a car modelled in Blender and loaded from OBJ, with lighting, textures, animation, and keyboard, mouse and touch controls. | JavaScript, WebGL, GLSL, Blender |
+| [**McQueen**](https://github.com/Samoggino/mcqueen-CG) 🚧 | Interactive 3D scene in raw **WebGL**: a car split into parts in Blender and loaded from OBJ, with textures, lighting, a Blender-style orbit camera and a control panel to lift the car and spin the wheels. | JavaScript, WebGL, GLSL, Blender |
 | [**SPACCA**](https://github.com/Samoggino/SPACCA) 👥 | Desktop card game with multiplayer matches and an admin area. | Java, JavaFX |
 | [**The Weeknd fan page**](https://github.com/Samoggino/TheWeeknd) | Unofficial fan site for the Digital Humanities exam, [live on GitHub Pages](https://samoggino.github.io/TheWeeknd/). | HTML, CSS |
 
