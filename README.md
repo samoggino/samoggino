@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Computer Science MSc student @ University of Bologna</b><br>
-  DuxShell plugin author · Self-hosting &amp; Linux enthusiast
+  DuxShell plugin author · Self-hosting &amp; Linux enthusiast 🐧
 </p>
 
 ---
