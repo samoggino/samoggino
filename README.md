@@ -79,8 +79,9 @@ many machines work together.
   Processes and threads, concurrency and synchronisation, scheduling, memory management, file systems.
   Practised every day since then, as a full-time Linux user.
 - **Parallel Computing** · *MSc* 🚧<br>
-  Shared-memory parallelism with **OpenMP** (loop scheduling, reductions) and message passing with **MPI**,
-  run as batch jobs on **SLURM** clusters, with speed-up and efficiency measurements. In **C**.
+  Shared-memory parallelism with **OpenMP** (loop scheduling, reductions), message passing with **MPI** and
+  GPU programming with **CUDA**, run as batch jobs on **SLURM** clusters, with speed-up and efficiency
+  measurements. In **C**.
 - **Distributed Systems** · *MSc* 🚧<br>
   Peer-to-peer architectures without a central coordinator; consensus under crash failures (FloodSet),
   commit–reveal protocols, replication with backup nodes, at-least-once delivery with idempotent,
@@ -170,6 +171,7 @@ Thesis: *Oltre i blocchi*, a topological analysis of Bitcoin's **Lightning Netwo
 <img align="absmiddle" src="https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face">
 <img align="absmiddle" src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white" alt="scikit-learn">
 <img align="absmiddle" src="https://img.shields.io/badge/OpenMP_%2F_MPI-555555" alt="OpenMP / MPI">
+<img align="absmiddle" src="https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white" alt="CUDA">
 <img align="absmiddle" src="https://img.shields.io/badge/WebGL-990000?logo=webgl&logoColor=white" alt="WebGL">
 
 **Data & tools**
